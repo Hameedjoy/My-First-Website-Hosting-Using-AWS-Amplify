@@ -14,9 +14,9 @@ The goal was to understand how websites can be deployed and hosted on AWS and ho
 ##AWS Services and Tools Used
 
  ```
-AWS Amplify: Used to build, deploy, and host the website.
-GitHub: Used to store and manage the website's source code.
-Web Browser: Used to access and verify the deployed    website.
+1. AWS Amplify: Used to build, deploy, and host the website.
+2. GitHub: Used to store and manage the website's source code.
+3. Web Browser: Used to access and verify the deployed    website.
 ```
 
 ##Implementation Steps
@@ -42,13 +42,14 @@ AWS Amplify successfully built and deployed the website, making it accessible th
 5. Verified Deployment
 
 Opened the generated Amplify URL in a web browser to confirm that the website was accessible.
-
+```
 ##Deployment Architecture
 
+```
 GitHub Repository
 AWS Amplify
 Live Website
-
+```
 ##Live Project
 
 Visit My Live Website https://main.d22z1hj73hrlbz.amplifyapp.com/
