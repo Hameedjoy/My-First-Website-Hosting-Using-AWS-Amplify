@@ -58,3 +58,16 @@ Visit My Live Website https://main.d22z1hj73hrlbz.amplifyapp.com/
 ##Lessons Learned
 
 This project helped me understand how source code stored in GitHub can be connected to AWS Amplify and deployed to a live environment.It also introduced me to the relationship between version control, cloud hosting, and automated deployment.
+
+
+
+## Project Screenshots
+
+### 1. AWS Amplify Deployment
+![AWS Amplify](Project%20Images/amplify-deployment.jpg)
+
+### 2. GitHub Repository
+![GitHub Repository](Project%20Images/github-repository.jpg)
+
+### 3. Live Website
+![Live Website](Project%20Images/live-website.jpg)
