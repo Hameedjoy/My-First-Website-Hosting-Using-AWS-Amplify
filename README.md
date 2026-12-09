@@ -2,7 +2,7 @@ This project documents my first practical experience hosting a website using AWS
 
 The goal was to understand how websites can be deployed and hosted on AWS and how GitHub integrates with AWS Amplify to support continuous deployment.
 
-#Objective 
+##Objective 
 ```
 1. Understand the fundamentals of website hosting on AWS.
 2. Learn how AWS Amplify works.
@@ -11,7 +11,7 @@ The goal was to understand how websites can be deployed and hosted on AWS and ho
 5. Deploy a website and make it publicly accessible over the internet.
 ```
 
-#AWS Services and Tools Used
+##AWS Services and Tools Used
 
  ```
 AWS Amplify: Used to build, deploy, and host the website.
@@ -19,14 +19,13 @@ GitHub: Used to store and manage the website's source code.
 Web Browser: Used to access and verify the deployed    website.
 ```
 
-#Implementation Steps
+##Implementation Steps
 
 ```
 1. Created a GitHub Repository
 
 Created a GitHub repository to store the website's source code. 
 
-Check out the 
 
 2. Connected GitHub to AWS Amplify
 
@@ -44,17 +43,17 @@ AWS Amplify successfully built and deployed the website, making it accessible th
 
 Opened the generated Amplify URL in a web browser to confirm that the website was accessible.
 
-#Deployment Architecture
+##Deployment Architecture
 
-GitHub Repository → AWS Amplify → Live Website
+GitHub Repository
+AWS Amplify
+Live Website
 
-#Live Project
+##Live Project
 
-"Visit My Live Website" (https://main.d22z1hj73hrlbz.amplifyapp.com/)
+Visit My Live Website https://main.d22z1hj73hrlbz.amplifyapp.com/
 
 
-#Lessons Learned
+##Lessons Learned
 
-```
 This project helped me understand how source code stored in GitHub can be connected to AWS Amplify and deployed to a live environment.It also introduced me to the relationship between version control, cloud hosting, and automated deployment.
-```
