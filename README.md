@@ -10,12 +10,14 @@ The goal was to understand how websites can be deployed and hosted on AWS and ho
 4. Understand the basics of Continuous Integration and        Continuous Deployment CI/CD
 5. Deploy a website and make it publicly accessible over the internet.
 ```
+
 #AWS Services and Tools Used
 
- AWS Amplify: Used to build, deploy, and host the website.
- GitHub: Used to store and manage the website's source code.
- Web Browser: Used to access and verify the deployed website.
-
+ ```
+AWS Amplify: Used to build, deploy, and host the website.
+GitHub: Used to store and manage the website's source code.
+Web Browser: Used to access and verify the deployed    website.
+```
 
 #Implementation Steps
 
@@ -46,11 +48,13 @@ Opened the generated Amplify URL in a web browser to confirm that the website wa
 
 GitHub Repository → AWS Amplify → Live Website
 
-Live Project
+#Live Project
 
 "Visit My Live Website" (https://main.d22z1hj73hrlbz.amplifyapp.com/)
 
 
-#Challenges and Lessons Learned
+#Lessons Learned
 
+```
 This project helped me understand how source code stored in GitHub can be connected to AWS Amplify and deployed to a live environment.It also introduced me to the relationship between version control, cloud hosting, and automated deployment.
+```
